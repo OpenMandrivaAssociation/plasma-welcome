@@ -5,7 +5,7 @@
 
 Summary:	A friendly onboarding wizard for Plasma
 Name:		plasma-welcome
-Version:	6.8.3
+Version:	6.8.4
 Release:	1
 License:	GPLv2+
 Group:		Graphical desktop/KDE
